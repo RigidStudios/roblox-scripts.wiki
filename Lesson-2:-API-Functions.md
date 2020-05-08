@@ -19,3 +19,15 @@ local color = BrickColor.new(Color3.new(0,0,0)) --[[Color3 Black]]
 local color2 = BrickColor.new(0,0,0) --[[RGB Black]]
 local color3 = BrickColor.new("Pastel Green") --[[Color Name Pastel Green]]
 ```
+
+### Moving Parts
+Of course you can use for loops to edit the position property, but there's a much better and effective way of doing it, TweenService:
+```lua
+local tweener = game:GetService("tweener") -- Get the tweening service, to be able to Tween later on.
+local part = workspace.part
+local objective = {} -- Creates an empty Dictionary for the objective of the Tween
+objective.Position = Vector3.new(0,2,0) -- The object will move 2 Studs upward if it's located at 0, 0, 0.
+
+local time = tweenInfo.new(1, Enum.EasingStyle.Quad)
+tweener:Create
+```
