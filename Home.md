@@ -10,6 +10,8 @@
 
 --Printing = says something in output, a.k.a. Console.
     print("Hello world!")
+    print(myVar) --Can also print values inside variables!
+    print(myVar + 1) --Supports Mathematical Operations
 
 --Output = A place to check for bugs, used to see printing commands or mistakes.
 --To access: View > Output
